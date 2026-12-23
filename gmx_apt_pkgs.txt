@@ -1,0 +1,9 @@
+amdrocm-base7.14
+amdrocm-llvm7.14
+amdrocm-runtime7.14
+amdrocm-sysdeps7.14
+libc6
+libfftw3-single3
+libgcc-s1
+libgomp1
+libstdc++6

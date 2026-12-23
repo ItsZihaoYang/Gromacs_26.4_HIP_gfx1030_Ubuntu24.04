@@ -1,0 +1,39 @@
+pid:22210 tid:0x7110521fe540 [Shutdown] [DxcoreLoader] Cannot unload libdxcore.so: (null)
+                         :-) GROMACS - gmx, 2026.4 (-:
+
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/mooreryanyang/gromacs_backup
+Command line:
+  gmx --version
+
+GROMACS version:     2026.4
+Precision:           mixed
+Memory model:        64 bit
+MPI library:         thread_mpi
+MPI version:         built in
+OpenMP support:      enabled (GMX_OPENMP_MAX_THREADS = 128)
+GPU support:         HIP
+NBNxM GPU setup:     super-cluster 2x2x2 / cluster 8 (cluster-pair splitting on)
+SIMD instructions:   AVX2_256
+CPU FFT library:     fftw-3.3.10-sse2-avx
+GPU FFT library:     VkFFT internal (1.3.1) with HIP backend
+Multi-GPU FFT:       none
+RDTSCP:              enabled
+TNG support:         enabled
+Hwloc support:       disabled
+Tracing support:     disabled
+Colvars support:     enabled (version 2025-10-13)
+CP2K support:        disabled
+Torch support:       disabled
+Plumed support:      enabled
+C compiler:          /usr/bin/gcc GNU 13.3.0
+C compiler flags:    -fexcess-precision=fast -funroll-all-loops -mavx2 -mfma -Wno-missing-field-initializers -O3 -DNDEBUG
+C++ compiler:        /usr/bin/g++ GNU 13.3.0
+C++ compiler flags:  -fexcess-precision=fast -funroll-all-loops -mavx2 -mfma -Wno-missing-field-initializers -Wno-unused-parameter -Wno-unused-variable -Wno-newline-eof -Wno-old-style-cast -Wno-zero-as-null-pointer-constant -Wno-unused-but-set-variable -Wno-sign-compare -Wno-unused-result -Wno-unused-value -Wno-stringop-truncation -Wno-cast-function-type-strict SHELL:-fopenmp -O3 -DNDEBUG
+BLAS library:        Internal
+LAPACK library:      Internal
+HIP compiler:        /opt/rocm/core-7.14/bin/hipcc 7.14.60850-0000000
+HIP compiler flags:  --offload-arch=gfx1030;-fPIC;-fno-gpu-rdc;-ffast-math;-munsafe-fp-atomics;-fdenormal-fp-math=ieee;-fcuda-flush-denormals-to-zero;-fno-slp-vectorize;-Wno-unused-command-line-argument;-Wno-pass-failed;-DNDEBUG -O3 -DNDEBUG
+HIP driver/runtime:  7.14.60850
+

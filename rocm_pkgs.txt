@@ -1,0 +1,40 @@
+ii  amdrocm-amdsmi7.14              7.14.0~pre3-29052710811                          amd64        AMD System Management libraries
+ii  amdrocm-base7.14                7.14.0~pre3-29052710811                          amd64        The ROCm-base package contains essential ROCm utilities
+ii  amdrocm-blas-host7.14           7.14.0~pre3-29052710811                          amd64        AMD library for BLAS in ROCm
+ii  amdrocm-blas7.14-gfx1030        7.14.0~pre3-29052710811                          amd64        AMD library for BLAS in ROCm
+ii  amdrocm-ccl-dev7.14             7.14.0~pre3-29052710811                          amd64        ROCm primitive header files
+ii  amdrocm-ck7.14                  7.14.0~pre3-29052710811                          amd64        High Performance Composable Kernel for AMD GPUs
+ii  amdrocm-core7.14-gfx1030        7.14.0~pre3-29052710811                          amd64        AMD ROCm core metapackage
+ii  amdrocm-debugger7.14            7.14.0~pre3-29052710811                          amd64        ROCm debugger
+ii  amdrocm-decode7.14              7.14.0~pre3-29052710811                          amd64        AMD ROCm video decode library
+ii  amdrocm-dnn-host7.14            7.14.0~pre3-29052710811                          amd64        AMD DNN Library
+ii  amdrocm-dnn7.14-gfx1030         7.14.0~pre3-29052710811                          amd64        AMD DNN Library
+ii  amdrocm-fft-host7.14            7.14.0~pre3-29052710811                          amd64        ROCm FFT library
+ii  amdrocm-fft7.14-gfx1030         7.14.0~pre3-29052710811                          amd64        ROCm FFT library
+ii  amdrocm-hipfile7.14             7.14.0~pre3-29052710811                          amd64        AMD ROCm hipFile library
+ii  amdrocm-hipify7.14              7.14.0~pre3-29052710811                          amd64        Hipify CUDA source
+ii  amdrocm-jpeg7.14                7.14.0~pre3-29052710811                          amd64        AMD ROCm JPEG decode library
+ii  amdrocm-llvm-dev7.14            7.14.0~pre3-29052710811                          amd64        AMD LLVM compiler libraries
+ii  amdrocm-llvm7.14                7.14.0~pre3-29052710811                          amd64        ROCm LLVM compiler
+ii  amdrocm-math-common7.14         7.14.0~pre3-29052710811                          amd64        Common files for math library
+ii  amdrocm-opencl                  7.14.0~pre3-29052710811                          amd64        AMD ROCm opencl libraries
+ii  amdrocm-opencl7.14              7.14.0~pre3-29052710811                          amd64        AMD ROCm opencl libraries
+ii  amdrocm-profiler-base7.14       7.14.0~pre3-29052710811                          amd64        ROCm profiler tools
+ii  amdrocm-rand-host7.14           7.14.0~pre3-29052710811                          amd64        ROCm random number generation library
+ii  amdrocm-rand7.14-gfx1030        7.14.0~pre3-29052710811                          amd64        ROCm random number generation library
+ii  amdrocm-rccl-host7.14           7.14.0~pre3-29052710811                          amd64        ROCm Communication Collectives Library. Optimized primitives for collective multi-GPU communication
+ii  amdrocm-rccl7.14-gfx1030        7.14.0~pre3-29052710811                          amd64        ROCm Communication Collectives Library. Optimized primitives for collective multi-GPU communication
+ii  amdrocm-rocshmem7.14            7.14.0~pre3-29052710811                          amd64        The ROCm OpenSHMEM (rocSHMEM) library, is an intra-kernel networking library that provides GPU-centric networking
+ii  amdrocm-runtime-dev7.14         7.14.0~pre3-29052710811                          amd64        AMD HIP runtime development files for ROCm platforms
+ii  amdrocm-runtime7.14             7.14.0~pre3-29052710811                          amd64        AMD HIP Runtime for ROCm platforms
+ii  amdrocm-solver-host7.14         7.14.0~pre3-29052710811                          amd64        AMD library for solver in ROCm
+ii  amdrocm-solver7.14-gfx1030      7.14.0~pre3-29052710811                          amd64        AMD library for solver in ROCm
+ii  amdrocm-sparse-host7.14         7.14.0~pre3-29052710811                          amd64        AMD library for sparse  in ROCm
+ii  amdrocm-sparse7.14-gfx1030      7.14.0~pre3-29052710811                          amd64        AMD library for sparse  in ROCm
+ii  amdrocm-sysdeps7.14             7.14.0~pre3-29052710811                          amd64        ROCm system dependencies
+ii  amdrocm-wsl7.14                 7.14.0~pre3-29052710811                          amd64        AMD ROCm WSL support library
+ii  amdrocm7.14-gfx1030             7.14.0~pre3-29052710811                          amd64        AMD ROCm metapackage
+rc  rocdxg-roct                     1.2.1                                            amd64        ROCDXG runtime libraries
+lrwxrwxrwx 1 root root 23 Dec 24 00:10 /etc/alternatives/rocm-lib -> /opt/rocm/core-7.14/lib
+lrwxrwxrwx 1 root root 26 Dec 24 03:36 /opt/rocm/lib -> /etc/alternatives/rocm-lib
+/etc/ld.so.conf.d/rocm-lib.conf:1:/opt/rocm/lib
